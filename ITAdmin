@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Administrator Resume</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Your Name</h1>
+<p>IT Administrator | Since 2018</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="container">
+<h2>Professional Summary</h2>
+<p>
+Experienced IT Administrator since 2018 with strong skills in system
+maintenance, troubleshooting, network support, and user assistance.
+Reliable, fast learner, and committed to maintaining stable IT systems.
+</p>
+
+<h2>Skills</h2>
+<ul>
+<li>System Administration</li>
+<li>Network Setup & Troubleshooting</li>
+<li>Hardware & Software Support</li>
+<li>User Technical Support</li>
+<li>Basic Security & Backup</li>
+</ul>
+
+<h2>Experience</h2>
+<p><strong>IT Administrator</strong> — 2018 to Present</p>
+<ul>
+<li>Maintained computer systems and networks</li>
+<li>Provided technical support to users</li>
+<li>Installed and configured hardware and software</li>
+</ul>
+</section>
+
+<footer>
+<p>© 2026 Your Name</p>
+</footer>
+
+</body>
+</html>
+Displaying 657B82EE-1A60-4E57-AD5D-D8234F37FB4E.jpeg.
